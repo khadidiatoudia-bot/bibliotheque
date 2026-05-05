@@ -1,0 +1,166 @@
+/* ===== Reset & base ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ===== Navigation ===== */
+nav {
+    background: #1a237e;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    height: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .95rem;
+    padding: .4rem .9rem;
+    border-radius: 4px;
+    transition: background .2s;
+}
+
+nav a:hover, nav a.active { background: rgba(255,255,255,.18); }
+
+nav .brand {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin-right: auto;
+}
+
+/* ===== Container ===== */
+.container {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+h1 { font-size: 1.7rem; margin-bottom: 1.5rem; color: #1a237e; }
+h2 { font-size: 1.3rem; margin-bottom: 1rem; color: #1a237e; }
+
+/* ===== Alerts ===== */
+.alert {
+    padding: .85rem 1.2rem;
+    border-radius: 6px;
+    margin-bottom: 1.2rem;
+    font-weight: 500;
+}
+.alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; }
+.alert-error   { background: #ffebee; color: #c62828; border-left: 4px solid #f44336; }
+
+/* ===== Cards ===== */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+}
+
+th {
+    background: #1a237e;
+    color: #fff;
+    padding: .75rem 1rem;
+    text-align: left;
+    font-weight: 600;
+}
+
+td { padding: .7rem 1rem; border-bottom: 1px solid #e8eaf6; vertical-align: middle; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f5f5ff; }
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    padding: .45rem 1rem;
+    border-radius: 5px;
+    font-size: .875rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: opacity .2s, transform .1s;
+}
+.btn:active { transform: scale(.97); }
+.btn:hover  { opacity: .87; }
+
+.btn-primary { background: #1a237e; color: #fff; }
+.btn-success { background: #388e3c; color: #fff; }
+.btn-warning { background: #f57c00; color: #fff; }
+.btn-danger  { background: #d32f2f; color: #fff; }
+.btn-secondary { background: #546e7a; color: #fff; }
+
+/* ===== Forms ===== */
+.form-group { margin-bottom: 1.2rem; }
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: .35rem;
+    color: #444;
+    font-size: .9rem;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: .6rem .9rem;
+    border: 1.5px solid #c5cae9;
+    border-radius: 6px;
+    font-size: .95rem;
+    transition: border-color .2s, box-shadow .2s;
+    background: #fafafa;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1a237e;
+    box-shadow: 0 0 0 3px rgba(26,35,126,.12);
+    background: #fff;
+}
+
+/* ===== Home cards grid ===== */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.home-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.09);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: transform .2s, box-shadow .2s;
+}
+.home-card:hover { transform: translateY(-4px); box-shadow: 0 6px 20px rgba(0,0,0,.13); }
+
+.home-card .icon { font-size: 2.8rem; margin-bottom: .8rem; }
+.home-card h2    { font-size: 1.1rem; margin-bottom: 1rem; }
+.home-card a     { margin: .2rem; }
+
+/* ===== Responsive ===== */
+@media (max-width: 640px) {
+    nav { flex-wrap: wrap; height: auto; padding: .8rem 1rem; }
+    td, th { padding: .5rem .6rem; font-size: .85rem; }
+    .container { padding: 0 .8rem; }
+}
